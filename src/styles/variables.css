@@ -1,0 +1,28 @@
+:root {
+  --bg-primary: #0a1f0a;
+  /* Deep Forest Green */
+  --bg-secondary: #0d260d;
+  --bg-tertiary: #143314;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #666666;
+
+  --accent: #ccff00;
+  /* Neon Lime/Volt */
+  --accent-hover: #b3e600;
+  --accent-glow: rgba(204, 255, 0, 0.3);
+
+  --error: #ff4444;
+  --success: #00c851;
+
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', 'Inter', sans-serif;
+
+  --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-medium: 0.4s cubic-bezier(0.45, 0, 0.55, 1);
+  --transition-slow: 0.8s cubic-bezier(0.76, 0, 0.24, 1);
+
+  --container-width: 1440px;
+  --header-height: 80px;
+}
